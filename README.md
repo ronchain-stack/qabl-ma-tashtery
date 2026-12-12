@@ -10,7 +10,7 @@ Most token-safety tools dump a dashboard on you in English and leave you to work
 
 | The screen | A major token | A freshly launched one |
 | --- | --- | --- |
-| ![Start](docs/01-start.png) | ![JUP verdict](docs/02-major-token.png) | ![Risky token verdict](docs/03-risky-token.png) |
+| ![Start](https://github.com/user-attachments/assets/d87560ab-6f2a-4e3b-9f02-1fe7970dd036) | ![JUP verdict](https://github.com/user-attachments/assets/a02c6224-2ec2-4b49-92ba-2175b6802a57) | ![Risky token verdict](https://github.com/user-attachments/assets/539578b7-8d29-42ec-b600-5fe2a675a45b) |
 
 All three are the live app at [qabl-ma-tashtery.falconron.workers.dev](https://qabl-ma-tashtery.falconron.workers.dev/), real Coingecko data, no mocked numbers.
 
@@ -30,10 +30,10 @@ browser  ──GET /?token=<mint>──────────►  Cloudflare W
          ◄──GET /api/check?token=<mint>──  (key in secret, 60s cache)   (/onchain/...)
 ```
 
-- `src/index.js` — Worker: serves the page, validates the address, caches each token's result for 60 seconds, maps upstream errors to plain Arabic messages.
-- `src/coingecko.js` — the four API calls, normalised into one small object.
-- `src/verdict.js` — the rules. Pure functions, thresholds at the top of the file, each factor returns a level plus the Arabic line shown to the user.
-- `src/ui.js` — the page. One HTML string, no framework, no build step.
+- `index.js` — Worker: serves the page, validates the address, caches each token's result for 60 seconds, maps upstream errors to plain Arabic messages.
+- `coingecko.js` — the four API calls, normalised into one small object.
+- `verdict.js` — the rules. Pure functions, thresholds at the top of the file, each factor returns a level plus the Arabic line shown to the user.
+- `ui.js` — the page. One HTML string, no framework, no build step.
 
 ## How Coingecko API is used
 
@@ -77,11 +77,11 @@ npm test
 
 The tests stub the Coingecko responses with realistic payloads and run the whole Worker path (validate → fetch → judge → JSON) for four token shapes: a fresh pool with open mint authority, a healthy token, a middling one, and a token with no pool. They also assert the key never appears in a response.
 
-`node test/preview.mjs` builds a self-contained preview of the page with mocked data for design work.
+`node preview.mjs` builds a self-contained preview of the page with mocked data for design work.
 
 ## Thresholds
 
-Every number the verdict uses is a constant in `src/verdict.js`:
+Every number the verdict uses is a constant in `verdict.js`:
 
 | Check | Medium risk | High risk |
 | --- | --- | --- |
