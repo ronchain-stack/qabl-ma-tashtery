@@ -1,0 +1,3 @@
+name = "qabl-ma-tashtery"
+main = "index.js"
+compatibility_date = "2026-12-01"

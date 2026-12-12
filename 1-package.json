@@ -1,0 +1,13 @@
+{
+  "name": "qabl-ma-tashtery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plain-Arabic Solana token check built on Coingecko API data",
+  "scripts": {
+    "test": "node test/run.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "wrangler deploy --dry-run --outdir=dist --minify"
+  }
+}
