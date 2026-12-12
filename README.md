@@ -6,6 +6,10 @@ Built for the [Long Tail hackathon](https://superteam.fun/earn/hackathon/long-ta
 
 Most token-safety tools dump a dashboard on you in English and leave you to work out what a 42% top-10 concentration or an open mint authority actually means. Someone who just saw a token in a Telegram group needs one line: buy or don't, and why. This does that in Arabic, in one screen, with no wallet connection and no sign-up.
 
+## Demo video
+
+A 75-second walkthrough, recorded on the live app: [qabl-ma-tashtery-demo.mp4](https://github.com/ronchain-stack/qabl-ma-tashtery/blob/main/2-qabl-ma-tashtery-demo.mp4) (also in this repo).
+
 ## Screenshots
 
 | The screen | A major token | A freshly launched one |
