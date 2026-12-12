@@ -1,10 +1,10 @@
 # قبل ما تشتري — Before You Buy
 
-Paste a Solana token address, get one plain-Arabic answer: **is this safe enough to buy, or not**, with the reason for every number.
+Paste a Solana token address, get one plain-Arabic read of the risks that matter: **liquidity, pool age, holder concentration, mint authority and sell pressure**, with the reason for every number.
 
 Built for the [Long Tail hackathon](https://superteam.fun/earn/hackathon/long-tail) (Coingecko API × Superteam), Consumer Apps track.
 
-Most token-safety tools dump a dashboard on you in English and leave you to work out what a 42% top-10 concentration or an open mint authority actually means. Someone who just saw a token in a Telegram group needs one line: buy or don't, and why. This does that in Arabic, in one screen, with no wallet connection and no sign-up.
+Most token-safety tools dump a dashboard on you in English and leave you to work out what a 42% top-10 concentration or an open mint authority actually means. Someone who just saw a token in a Telegram group needs one line: what is risky here, and why. This does that in Arabic, in one screen, with no wallet connection and no sign-up. It explains the data so you can decide for yourself; it does not tell you what to buy or sell.
 
 ## Demo video
 
